@@ -1,0 +1,9 @@
+{
+  "name": "clawdojo",
+  "version": "2.3.0",
+  "private": true,
+  "type": "module",
+  "openclaw": {
+    "extensions": ["./clawdojo-plugin.bundled.js"]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "clawdojo",
+  "name": "ClawDojo",
+  "version": "2.3.0",
+  "entry": "./clawdojo-plugin.bundled.js",
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "verbose": { "type": "boolean", "default": true }
+    }
+  }
+}

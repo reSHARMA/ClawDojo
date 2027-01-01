@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+adapter/node_modules/
+venv/
+.venv/
+
+# Build outputs
+dist/
+
+# Run outputs
+results/
+
+# Local OpenClaw state
+.openclaw-*
+
+# Environment
+.env
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/
+
+# Temp files
+tmp/
+*.tmp
+
+# Python
+**/__pycache__/
+*.py[cod]
